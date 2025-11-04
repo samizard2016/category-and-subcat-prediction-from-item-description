@@ -1,0 +1,155 @@
+04-10-2022 14:24:05 INFO     [emppcpl.py:33] A new session of emppccpl starts
+04-10-2022 14:24:05 INFO     [emp_preprocessing.py:10] data preprocessing starts
+04-10-2022 14:24:20 INFO     [emp_preprocessing.py:28] 283231 records read from master data with 4 variables
+04-10-2022 14:24:21 INFO     [emp_preprocessing.py:39] 283231 records saved in the master after cleaning
+04-10-2022 14:24:21 INFO     [emp_preprocessing.py:50] final categories are ['APPLICATIONS' 'AUTOMOTIVE' 'BOOKS' 'FMCG-FB'
+ 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR' 'Other Categories'
+ 'COMPUTERS' 'FMCG-HC' 'FMCG-PC' 'FURNITURE & HOME IMPROVEMENT'
+ 'MEDICAL SUPPLIES' 'MEN_FOOTWEAR' 'MEN_WEAR' 'MOBILE'
+ 'MOBILE ACCESSORIES' 'SMALL APPLIANCES' 'TRAVEL ACCESSORIES'
+ 'WOMEN_FOOTWEAR' 'WOMEN_WEAR']
+04-10-2022 14:24:21 INFO     [emp_preprocessing.py:56] category probabilities are {'MEN_WEAR': 0.14858543026716708, 'FMCG-PC': 0.13880542737200377, 'WOMEN_WEAR': 0.11351158594927815, 'FMCG-FB': 0.1036962761844572, 'MOBILE ACCESSORIES': 0.09876037580632063, 'FURNITURE & HOME IMPROVEMENT': 0.08180601699672706, 'MEN_FOOTWEAR': 0.06354883469676695, 'BOOKS': 0.0324293597805325, 'Other Categories': 0.031846796431181615, 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR': 0.027182758949408786, 'FMCG-HC': 0.023779176714413323, 'MOBILE': 0.022278634753964077, 'MEDICAL SUPPLIES': 0.019605904720881542, 'COMPUTERS': 0.019288142893962877, 'APPLICATIONS': 0.01870204885764623, 'SMALL APPLIANCES': 0.018267774360857393, 'TRAVEL ACCESSORIES': 0.014119217176085951, 'WOMEN_FOOTWEAR': 0.011993743622696668, 'AUTOMOTIVE': 0.01179249446564818}
+04-10-2022 14:24:22 INFO     [emp_preprocessing.py:67] data has been prepared for the models and saved in dev_data.csv
+04-10-2022 14:24:22 INFO     [models.py:27] uploaded dev data dev_data.csv
+04-10-2022 14:24:22 INFO     [models.py:37] train-test split successfully done with 20.0% test size
+04-10-2022 14:24:22 INFO     [models.py:70] model pipeline has been defined
+04-10-2022 14:33:50 INFO     [emppcpl.py:35] A new session of emppccpl starts
+04-10-2022 14:33:50 INFO     [emp_preprocessing.py:10] data preprocessing starts
+04-10-2022 14:34:06 INFO     [emp_preprocessing.py:28] 283231 records read from master data with 4 variables
+04-10-2022 14:34:06 INFO     [emp_preprocessing.py:39] 283231 records saved in the master after cleaning
+04-10-2022 14:34:06 INFO     [emp_preprocessing.py:50] final categories are ['APPLICATIONS' 'AUTOMOTIVE' 'BOOKS' 'FMCG-FB'
+ 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR' 'Other Categories'
+ 'COMPUTERS' 'FMCG-HC' 'FMCG-PC' 'FURNITURE & HOME IMPROVEMENT'
+ 'MEDICAL SUPPLIES' 'MEN_FOOTWEAR' 'MEN_WEAR' 'MOBILE'
+ 'MOBILE ACCESSORIES' 'SMALL APPLIANCES' 'TRAVEL ACCESSORIES'
+ 'WOMEN_FOOTWEAR' 'WOMEN_WEAR']
+04-10-2022 14:34:06 INFO     [emp_preprocessing.py:56] category probabilities are {'MEN_WEAR': 0.14858543026716708, 'FMCG-PC': 0.13880542737200377, 'WOMEN_WEAR': 0.11351158594927815, 'FMCG-FB': 0.1036962761844572, 'MOBILE ACCESSORIES': 0.09876037580632063, 'FURNITURE & HOME IMPROVEMENT': 0.08180601699672706, 'MEN_FOOTWEAR': 0.06354883469676695, 'BOOKS': 0.0324293597805325, 'Other Categories': 0.031846796431181615, 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR': 0.027182758949408786, 'FMCG-HC': 0.023779176714413323, 'MOBILE': 0.022278634753964077, 'MEDICAL SUPPLIES': 0.019605904720881542, 'COMPUTERS': 0.019288142893962877, 'APPLICATIONS': 0.01870204885764623, 'SMALL APPLIANCES': 0.018267774360857393, 'TRAVEL ACCESSORIES': 0.014119217176085951, 'WOMEN_FOOTWEAR': 0.011993743622696668, 'AUTOMOTIVE': 0.01179249446564818}
+04-10-2022 14:34:07 INFO     [emp_preprocessing.py:67] data has been prepared for the models and saved in dev_data.csv
+04-10-2022 14:34:08 INFO     [models.py:27] uploaded dev data dev_data.csv
+04-10-2022 14:34:08 INFO     [models.py:37] train-test split successfully done with 20.0% test size
+04-10-2022 14:34:08 INFO     [models.py:70] model pipeline has been defined
+04-10-2022 14:35:49 INFO     [emppcpl.py:36] A new session of emppccpl starts
+04-10-2022 14:35:49 INFO     [emp_preprocessing.py:10] data preprocessing starts
+04-10-2022 14:36:05 INFO     [emp_preprocessing.py:28] 283231 records read from master data with 4 variables
+04-10-2022 14:36:05 INFO     [emp_preprocessing.py:39] 283231 records saved in the master after cleaning
+04-10-2022 14:36:05 INFO     [emp_preprocessing.py:50] final categories are ['APPLICATIONS' 'AUTOMOTIVE' 'BOOKS' 'FMCG-FB'
+ 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR' 'Other Categories'
+ 'COMPUTERS' 'FMCG-HC' 'FMCG-PC' 'FURNITURE & HOME IMPROVEMENT'
+ 'MEDICAL SUPPLIES' 'MEN_FOOTWEAR' 'MEN_WEAR' 'MOBILE'
+ 'MOBILE ACCESSORIES' 'SMALL APPLIANCES' 'TRAVEL ACCESSORIES'
+ 'WOMEN_FOOTWEAR' 'WOMEN_WEAR']
+04-10-2022 14:36:05 INFO     [emp_preprocessing.py:56] category probabilities are {'MEN_WEAR': 0.14858543026716708, 'FMCG-PC': 0.13880542737200377, 'WOMEN_WEAR': 0.11351158594927815, 'FMCG-FB': 0.1036962761844572, 'MOBILE ACCESSORIES': 0.09876037580632063, 'FURNITURE & HOME IMPROVEMENT': 0.08180601699672706, 'MEN_FOOTWEAR': 0.06354883469676695, 'BOOKS': 0.0324293597805325, 'Other Categories': 0.031846796431181615, 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR': 0.027182758949408786, 'FMCG-HC': 0.023779176714413323, 'MOBILE': 0.022278634753964077, 'MEDICAL SUPPLIES': 0.019605904720881542, 'COMPUTERS': 0.019288142893962877, 'APPLICATIONS': 0.01870204885764623, 'SMALL APPLIANCES': 0.018267774360857393, 'TRAVEL ACCESSORIES': 0.014119217176085951, 'WOMEN_FOOTWEAR': 0.011993743622696668, 'AUTOMOTIVE': 0.01179249446564818}
+04-10-2022 14:36:06 INFO     [emp_preprocessing.py:67] data has been prepared for the models and saved in dev_data.csv
+04-10-2022 14:36:06 INFO     [models.py:27] uploaded dev data dev_data.csv
+04-10-2022 14:36:06 INFO     [models.py:37] train-test split successfully done with 20.0% test size
+04-10-2022 14:36:06 INFO     [models.py:70] model pipeline has been defined
+04-10-2022 14:37:52 INFO     [emppcpl.py:36] A new session of emppccpl starts
+04-10-2022 14:37:52 INFO     [emp_preprocessing.py:10] data preprocessing starts
+04-10-2022 14:38:08 INFO     [emp_preprocessing.py:28] 283231 records read from master data with 4 variables
+04-10-2022 14:38:08 INFO     [emp_preprocessing.py:39] 283231 records saved in the master after cleaning
+04-10-2022 14:38:08 INFO     [emp_preprocessing.py:50] final categories are ['APPLICATIONS' 'AUTOMOTIVE' 'BOOKS' 'FMCG-FB'
+ 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR' 'Other Categories'
+ 'COMPUTERS' 'FMCG-HC' 'FMCG-PC' 'FURNITURE & HOME IMPROVEMENT'
+ 'MEDICAL SUPPLIES' 'MEN_FOOTWEAR' 'MEN_WEAR' 'MOBILE'
+ 'MOBILE ACCESSORIES' 'SMALL APPLIANCES' 'TRAVEL ACCESSORIES'
+ 'WOMEN_FOOTWEAR' 'WOMEN_WEAR']
+04-10-2022 14:38:08 INFO     [emp_preprocessing.py:56] category probabilities are {'MEN_WEAR': 0.14858543026716708, 'FMCG-PC': 0.13880542737200377, 'WOMEN_WEAR': 0.11351158594927815, 'FMCG-FB': 0.1036962761844572, 'MOBILE ACCESSORIES': 0.09876037580632063, 'FURNITURE & HOME IMPROVEMENT': 0.08180601699672706, 'MEN_FOOTWEAR': 0.06354883469676695, 'BOOKS': 0.0324293597805325, 'Other Categories': 0.031846796431181615, 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR': 0.027182758949408786, 'FMCG-HC': 0.023779176714413323, 'MOBILE': 0.022278634753964077, 'MEDICAL SUPPLIES': 0.019605904720881542, 'COMPUTERS': 0.019288142893962877, 'APPLICATIONS': 0.01870204885764623, 'SMALL APPLIANCES': 0.018267774360857393, 'TRAVEL ACCESSORIES': 0.014119217176085951, 'WOMEN_FOOTWEAR': 0.011993743622696668, 'AUTOMOTIVE': 0.01179249446564818}
+04-10-2022 14:38:09 INFO     [emp_preprocessing.py:67] data has been prepared for the models and saved in dev_data.csv
+04-10-2022 14:38:09 INFO     [models.py:27] uploaded dev data dev_data.csv
+04-10-2022 14:38:09 INFO     [models.py:37] train-test split successfully done with 20.0% test size
+04-10-2022 14:38:09 INFO     [models.py:70] model pipeline has been defined
+04-10-2022 16:45:37 INFO     [emppcpl.py:37] A new session of emppccpl starts
+04-10-2022 16:45:37 INFO     [emp_preprocessing.py:10] data preprocessing starts
+04-10-2022 16:45:55 INFO     [emp_preprocessing.py:28] 283231 records read from master data with 4 variables
+04-10-2022 16:45:55 INFO     [emp_preprocessing.py:39] 283231 records saved in the master after cleaning
+04-10-2022 16:45:56 INFO     [emp_preprocessing.py:50] final categories are ['APPLICATIONS' 'AUTOMOTIVE' 'BOOKS' 'FMCG-FB'
+ 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR' 'Other Categories'
+ 'COMPUTERS' 'FMCG-HC' 'FMCG-PC' 'FURNITURE & HOME IMPROVEMENT'
+ 'MEDICAL SUPPLIES' 'MEN_FOOTWEAR' 'MEN_WEAR' 'MOBILE'
+ 'MOBILE ACCESSORIES' 'SMALL APPLIANCES' 'TRAVEL ACCESSORIES'
+ 'WOMEN_FOOTWEAR' 'WOMEN_WEAR']
+04-10-2022 16:45:56 INFO     [emp_preprocessing.py:56] category probabilities are {'MEN_WEAR': 0.14858543026716708, 'FMCG-PC': 0.13880542737200377, 'WOMEN_WEAR': 0.11351158594927815, 'FMCG-FB': 0.1036962761844572, 'MOBILE ACCESSORIES': 0.09876037580632063, 'FURNITURE & HOME IMPROVEMENT': 0.08180601699672706, 'MEN_FOOTWEAR': 0.06354883469676695, 'BOOKS': 0.0324293597805325, 'Other Categories': 0.031846796431181615, 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR': 0.027182758949408786, 'FMCG-HC': 0.023779176714413323, 'MOBILE': 0.022278634753964077, 'MEDICAL SUPPLIES': 0.019605904720881542, 'COMPUTERS': 0.019288142893962877, 'APPLICATIONS': 0.01870204885764623, 'SMALL APPLIANCES': 0.018267774360857393, 'TRAVEL ACCESSORIES': 0.014119217176085951, 'WOMEN_FOOTWEAR': 0.011993743622696668, 'AUTOMOTIVE': 0.01179249446564818}
+04-10-2022 16:45:57 INFO     [emp_preprocessing.py:67] data has been prepared for the models and saved in dev_data.csv
+04-10-2022 16:45:57 INFO     [models.py:27] uploaded dev data dev_data.csv
+04-10-2022 16:45:57 INFO     [models.py:37] train-test split successfully done with 20.0% test size
+04-10-2022 16:45:57 INFO     [models.py:70] model pipeline has been defined
+04-10-2022 16:58:56 ERROR    [models.py:108] probelm in predicting: 'training and predictions'
+06-10-2022 15:29:50 INFO     [emppcpl.py:38] A new session of emppccpl starts
+06-10-2022 15:29:50 INFO     [emp_preprocessing.py:10] data preprocessing starts
+06-10-2022 15:30:08 INFO     [emp_preprocessing.py:28] 283231 records read from master data with 4 variables
+06-10-2022 15:30:09 INFO     [emp_preprocessing.py:39] 283231 records saved in the master after cleaning
+06-10-2022 15:30:09 INFO     [emp_preprocessing.py:50] final categories are ['APPLICATIONS' 'AUTOMOTIVE' 'BOOKS' 'FMCG-FB'
+ 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR' 'Other Categories'
+ 'COMPUTERS' 'FMCG-HC' 'FMCG-PC' 'FURNITURE & HOME IMPROVEMENT'
+ 'MEDICAL SUPPLIES' 'MEN_FOOTWEAR' 'MEN_WEAR' 'MOBILE'
+ 'MOBILE ACCESSORIES' 'SMALL APPLIANCES' 'TRAVEL ACCESSORIES'
+ 'WOMEN_FOOTWEAR' 'WOMEN_WEAR']
+06-10-2022 15:30:09 INFO     [emp_preprocessing.py:56] category probabilities are {'MEN_WEAR': 0.14858543026716708, 'FMCG-PC': 0.13880542737200377, 'WOMEN_WEAR': 0.11351158594927815, 'FMCG-FB': 0.1036962761844572, 'MOBILE ACCESSORIES': 0.09876037580632063, 'FURNITURE & HOME IMPROVEMENT': 0.08180601699672706, 'MEN_FOOTWEAR': 0.06354883469676695, 'BOOKS': 0.0324293597805325, 'Other Categories': 0.031846796431181615, 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR': 0.027182758949408786, 'FMCG-HC': 0.023779176714413323, 'MOBILE': 0.022278634753964077, 'MEDICAL SUPPLIES': 0.019605904720881542, 'COMPUTERS': 0.019288142893962877, 'APPLICATIONS': 0.01870204885764623, 'SMALL APPLIANCES': 0.018267774360857393, 'TRAVEL ACCESSORIES': 0.014119217176085951, 'WOMEN_FOOTWEAR': 0.011993743622696668, 'AUTOMOTIVE': 0.01179249446564818}
+06-10-2022 15:30:10 INFO     [emp_preprocessing.py:67] data has been prepared for the models and saved in dev_data.csv
+06-10-2022 15:30:10 INFO     [models.py:27] uploaded dev data dev_data.csv
+06-10-2022 15:30:10 INFO     [models.py:37] train-test split successfully done with 20.0% test size
+06-10-2022 15:30:10 INFO     [models.py:70] model pipeline has been defined
+06-10-2022 15:41:22 ERROR    [models.py:108] probelm in predicting: 'new data item'
+06-10-2022 16:16:22 INFO     [emppcpl.py:40] A new session of emppccpl starts
+06-10-2022 16:16:22 INFO     [emp_preprocessing.py:10] data preprocessing starts
+06-10-2022 16:16:38 INFO     [emp_preprocessing.py:28] 283231 records read from master data with 4 variables
+06-10-2022 16:16:38 INFO     [emp_preprocessing.py:39] 283231 records saved in the master after cleaning
+06-10-2022 16:16:38 INFO     [emp_preprocessing.py:50] final categories are ['APPLICATIONS' 'AUTOMOTIVE' 'BOOKS' 'FMCG-FB'
+ 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR' 'Other Categories'
+ 'COMPUTERS' 'FMCG-HC' 'FMCG-PC' 'FURNITURE & HOME IMPROVEMENT'
+ 'MEDICAL SUPPLIES' 'MEN_FOOTWEAR' 'MEN_WEAR' 'MOBILE'
+ 'MOBILE ACCESSORIES' 'SMALL APPLIANCES' 'TRAVEL ACCESSORIES'
+ 'WOMEN_FOOTWEAR' 'WOMEN_WEAR']
+06-10-2022 16:16:38 INFO     [emp_preprocessing.py:56] category probabilities are {'MEN_WEAR': 0.14858543026716708, 'FMCG-PC': 0.13880542737200377, 'WOMEN_WEAR': 0.11351158594927815, 'FMCG-FB': 0.1036962761844572, 'MOBILE ACCESSORIES': 0.09876037580632063, 'FURNITURE & HOME IMPROVEMENT': 0.08180601699672706, 'MEN_FOOTWEAR': 0.06354883469676695, 'BOOKS': 0.0324293597805325, 'Other Categories': 0.031846796431181615, 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR': 0.027182758949408786, 'FMCG-HC': 0.023779176714413323, 'MOBILE': 0.022278634753964077, 'MEDICAL SUPPLIES': 0.019605904720881542, 'COMPUTERS': 0.019288142893962877, 'APPLICATIONS': 0.01870204885764623, 'SMALL APPLIANCES': 0.018267774360857393, 'TRAVEL ACCESSORIES': 0.014119217176085951, 'WOMEN_FOOTWEAR': 0.011993743622696668, 'AUTOMOTIVE': 0.01179249446564818}
+06-10-2022 16:16:39 INFO     [emp_preprocessing.py:67] data has been prepared for the models and saved in dev_data.csv
+06-10-2022 16:16:40 INFO     [models.py:27] uploaded dev data dev_data.csv
+06-10-2022 16:16:40 INFO     [models.py:37] train-test split successfully done with 20.0% test size
+06-10-2022 16:16:40 INFO     [models.py:70] model pipeline has been defined
+06-10-2022 16:28:30 INFO     [models.py:111] predictions performed successfully
+06-10-2022 16:28:35 INFO     [models.py:111] predictions performed successfully
+06-10-2022 16:32:26 INFO     [models.py:111] predictions performed successfully
+06-10-2022 16:36:37 INFO     [models.py:111] predictions performed successfully
+06-10-2022 16:36:39 INFO     [models.py:111] predictions performed successfully
+06-10-2022 16:36:41 INFO     [models.py:111] predictions performed successfully
+06-10-2022 16:45:11 INFO     [emppcpl.py:40] A new session of emppccpl starts
+06-10-2022 16:45:11 INFO     [emp_preprocessing.py:10] data preprocessing starts
+06-10-2022 16:45:27 INFO     [emp_preprocessing.py:28] 283231 records read from master data with 4 variables
+06-10-2022 16:45:27 INFO     [emp_preprocessing.py:39] 283231 records saved in the master after cleaning
+06-10-2022 16:45:27 INFO     [emp_preprocessing.py:50] final categories are ['APPLICATIONS' 'AUTOMOTIVE' 'BOOKS' 'FMCG-FB'
+ 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR' 'Other Categories'
+ 'COMPUTERS' 'FMCG-HC' 'FMCG-PC' 'FURNITURE & HOME IMPROVEMENT'
+ 'MEDICAL SUPPLIES' 'MEN_FOOTWEAR' 'MEN_WEAR' 'MOBILE'
+ 'MOBILE ACCESSORIES' 'SMALL APPLIANCES' 'TRAVEL ACCESSORIES'
+ 'WOMEN_FOOTWEAR' 'WOMEN_WEAR']
+06-10-2022 16:45:27 INFO     [emp_preprocessing.py:56] category probabilities are {'MEN_WEAR': 0.14858543026716708, 'FMCG-PC': 0.13880542737200377, 'WOMEN_WEAR': 0.11351158594927815, 'FMCG-FB': 0.1036962761844572, 'MOBILE ACCESSORIES': 0.09876037580632063, 'FURNITURE & HOME IMPROVEMENT': 0.08180601699672706, 'MEN_FOOTWEAR': 0.06354883469676695, 'BOOKS': 0.0324293597805325, 'Other Categories': 0.031846796431181615, 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR': 0.027182758949408786, 'FMCG-HC': 0.023779176714413323, 'MOBILE': 0.022278634753964077, 'MEDICAL SUPPLIES': 0.019605904720881542, 'COMPUTERS': 0.019288142893962877, 'APPLICATIONS': 0.01870204885764623, 'SMALL APPLIANCES': 0.018267774360857393, 'TRAVEL ACCESSORIES': 0.014119217176085951, 'WOMEN_FOOTWEAR': 0.011993743622696668, 'AUTOMOTIVE': 0.01179249446564818}
+06-10-2022 16:45:28 INFO     [emp_preprocessing.py:67] data has been prepared for the models and saved in dev_data.csv
+06-10-2022 16:45:29 INFO     [models.py:27] uploaded dev data dev_data.csv
+06-10-2022 16:45:29 INFO     [models.py:37] train-test split successfully done with 20.0% test size
+06-10-2022 16:45:29 INFO     [models.py:70] model pipeline has been defined
+06-10-2022 16:57:43 INFO     [models.py:111] predictions performed successfully by sgd
+06-10-2022 16:57:48 INFO     [models.py:111] predictions performed successfully by sgd_tfidf
+06-10-2022 17:02:15 INFO     [models.py:111] predictions performed successfully by svc
+06-10-2022 17:08:08 INFO     [models.py:111] predictions performed successfully by svc_tfidf
+06-10-2022 17:08:11 INFO     [models.py:111] predictions performed successfully by mnb
+06-10-2022 17:08:13 INFO     [models.py:111] predictions performed successfully by mnb_tfidf
+14-11-2022 16:50:18 INFO     [emppcpl.py:40] A new session of emppccpl starts
+14-11-2022 16:50:18 INFO     [emp_preprocessing.py:10] data preprocessing starts
+14-11-2022 16:50:36 INFO     [emp_preprocessing.py:28] 283231 records read from master data with 4 variables
+14-11-2022 16:50:37 INFO     [emp_preprocessing.py:39] 283231 records saved in the master after cleaning
+14-11-2022 16:50:37 INFO     [emp_preprocessing.py:50] final categories are ['APPLICATIONS' 'AUTOMOTIVE' 'BOOKS' 'FMCG-FB'
+ 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR' 'Other Categories'
+ 'COMPUTERS' 'FMCG-HC' 'FMCG-PC' 'FURNITURE & HOME IMPROVEMENT'
+ 'MEDICAL SUPPLIES' 'MEN_FOOTWEAR' 'MEN_WEAR' 'MOBILE'
+ 'MOBILE ACCESSORIES' 'SMALL APPLIANCES' 'TRAVEL ACCESSORIES'
+ 'WOMEN_FOOTWEAR' 'WOMEN_WEAR']
+14-11-2022 16:50:37 INFO     [emp_preprocessing.py:56] category probabilities are {'MEN_WEAR': 0.14858543026716708, 'FMCG-PC': 0.13880542737200377, 'WOMEN_WEAR': 0.11351158594927815, 'FMCG-FB': 0.1036962761844572, 'MOBILE ACCESSORIES': 0.09876037580632063, 'FURNITURE & HOME IMPROVEMENT': 0.08180601699672706, 'MEN_FOOTWEAR': 0.06354883469676695, 'BOOKS': 0.0324293597805325, 'Other Categories': 0.031846796431181615, 'CHILDREN TOYS, GAMES, CLOTHING & FOOTWEAR': 0.027182758949408786, 'FMCG-HC': 0.023779176714413323, 'MOBILE': 0.022278634753964077, 'MEDICAL SUPPLIES': 0.019605904720881542, 'COMPUTERS': 0.019288142893962877, 'APPLICATIONS': 0.01870204885764623, 'SMALL APPLIANCES': 0.018267774360857393, 'TRAVEL ACCESSORIES': 0.014119217176085951, 'WOMEN_FOOTWEAR': 0.011993743622696668, 'AUTOMOTIVE': 0.01179249446564818}
+14-11-2022 16:50:38 INFO     [emp_preprocessing.py:67] data has been prepared for the models and saved in dev_data.csv
+14-11-2022 16:50:38 INFO     [models.py:27] uploaded dev data dev_data.csv
+14-11-2022 16:50:38 INFO     [models.py:37] train-test split successfully done with 20.0% test size
+14-11-2022 16:50:38 INFO     [models.py:70] model pipeline has been defined
+14-11-2022 17:02:22 INFO     [models.py:111] predictions performed successfully by sgd
+14-11-2022 17:02:26 INFO     [models.py:111] predictions performed successfully by sgd_tfidf
+14-11-2022 17:05:48 INFO     [models.py:111] predictions performed successfully by svc
+14-11-2022 17:09:38 INFO     [models.py:111] predictions performed successfully by svc_tfidf
+14-11-2022 17:09:40 INFO     [models.py:111] predictions performed successfully by mnb
+14-11-2022 17:09:41 INFO     [models.py:111] predictions performed successfully by mnb_tfidf

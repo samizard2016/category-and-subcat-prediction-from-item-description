@@ -1,0 +1,23 @@
+{
+    "master_data":"category master 16th Aug.xlsx",
+    "master_sheet":"master_16Aug",
+    "new data to classify": "Uncategorized items Aug22_InAppP (1).xlsx",
+    "new data ws":"Sheet1",
+    "item_desc":"Itm_desc",
+    "category_desc":"catg_desc",
+    "new data item":"OrderItem_1",
+    "category_threshhold_to_merge":0.01,    
+    "sample_for_dev_data":"yes",
+    "sample_size":0.5,
+    "weighing":"pps",
+    "test_size": 0.20,
+    "cv":2,
+    "training and predictions":"yes",
+    "pre_proc":{
+        "working folder":"C:\\Works\\classification\\eMP PC\\data",
+        "last_saved_master_data": "last_saved_master_data.xlsx",
+        "new_master_data": "yes",
+        "clean_master":"yes",
+        "merge_niche_categories":"yes"   
+    }
+}
